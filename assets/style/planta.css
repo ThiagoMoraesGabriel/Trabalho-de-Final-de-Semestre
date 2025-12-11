@@ -1,0 +1,232 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    margin: 0px;
+}
+
+/*MENU*/
+.barra{
+    display: flex;
+    justify-content: space-between;
+    background-color: #db2727;
+    border: #000000 solid 3px;
+    border-radius: 7px;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.barra ul{
+    list-style-type: none;
+    margin: 10px;
+    padding: 0;
+}
+
+.barra nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.barra nav ul{
+    display: flex;
+    gap: 20px;
+}
+
+.barra ul li{
+    display: inline;
+    border: 2px solid #ffffff;
+    border-radius: 20px;
+    padding: 0 30px;
+}
+
+.barra ul li a{
+    color: rgb(255, 248, 248);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.barra ul li a:hover{
+    color: rgb(136, 136, 136);
+}
+
+/*Logo*/
+.logo{
+    display: flex;
+    height: 100px;
+    width: 300px; 
+}   
+
+/*Pesquisa*/
+.pesquisa{
+    display: flex;
+    gap: 16px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    height: 10px;
+    border: 2px solid #e4e4e4;
+    background-color: black;
+    border-radius: 30px;
+    padding: 20px;
+    width: 550px;
+    margin: 10px;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    width: 100%;
+    align-items: center;
+}
+
+/*Redes Sociais*/
+.rsociais {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    font-size:20px;
+    text-align: center;
+    background-color: #db2727;
+    color: rgb(255, 255, 255);
+    height: 100px;
+    border: #000000 solid 3px;
+    border-radius: 7px;
+    padding: 20px 0;
+}
+
+
+
+/* CARD PRINCIPAL */
+.pokemon-card {
+    border-radius: 12px;
+    overflow: hidden;
+    width: 260px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER COM FUNDO GRADIENTE */
+.card-header {
+    background: linear-gradient(to bottom, var(--main-color) 0%, #050f6bff 100%);
+    text-align: center;
+    border-radius: 12px 12px 0 0;
+}
+
+.poke-image {
+    width: 160px;
+    height: 160px;
+}
+
+/* CORPO DO CARD */
+.card-body {
+    padding: 15px;
+}
+
+.poke-id {
+    font-weight: bold;
+    color: #666;
+}
+
+.poke-name {
+    text-transform: capitalize;
+    font-size: 24px;
+    margin: 5px 0;
+}
+
+/* TIPOS */
+.types {
+    margin: 8px 0;
+}
+
+.type-badge {
+    padding: 3px 8px;
+    border-radius: 4px;
+    color: white;
+    margin-right: 4px;
+}
+
+/* INFO ALTURA / PESO */
+.info-row {
+    display: flex;
+    justify-content: space-around;
+    margin: 10px 0;
+}
+
+.info-box h4 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.info-box p {
+    font-size: 14px;
+    margin: 3px 0 0 0;
+}
+
+/* HABILIDADES */
+.abilities {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* STATS */
+.stats-wrapper {
+    margin-top: 10px;
+}
+
+.stat-line {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.stat-value {
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.progress-bg {
+    background: #e4e4e4;
+    height: 10px;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 5px;
+    background-color: var(--main-color);
+}
+
+/* GRID (para alinhar os cards do JS) */
+#grid,
+.pokedex-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
